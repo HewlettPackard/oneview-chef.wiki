@@ -145,10 +145,24 @@ You can find the resource examples [here](https://github.com/HewlettPackard/onev
 
 Are you running into a road block? Have an issue with unexpected bahavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-chef/issues)
 
-For more information on how to open a new issue refer to [How can I get help & support](https://github.com/HewlettPackard/oneview-chef/wiki#getting-help---how-can-i-get-help—support)
+When creating an issue, recommend providing the following and any additional information which would help address quicker.
 
-# License
-This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICENSE) for more info.
+> ### Scenario/Intent
+> [What you are trying to achieve but can't?]
+> ### Environment Details
+> - **OneView SDK Version:** [Version of this SDK for which you are encountering the issue]
+> - **OneView Appliance Version:** [Version of the OneView appliance you're interacting with]
+> - **OneView Client API Version:** [API version of your client object]
+> - **Ruby Version:** [Version of Python in your environment]
+> - **Platform:** [OS distribution and release version]
+> ### Steps to Reproduce
+> [What are the complete steps needed to do in order to reproduce your problem?]
+> ### Expected Result
+> [What do you *expect* to happen after taking the steps above?]
+> ### Actual Result
+> [What *actually* happens after the steps above? Include error output or a link to a gist.]
+
+***
 
 # Contributing and feature requests
 **Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it.
@@ -194,9 +208,11 @@ You can find the list of contributors [here](https://github.com/HewlettPackard/o
 * [HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
 * [HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
 
-
 ### HPE OneView Community
 
 * [HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
 
 Learn more about HPE OneView at [hpe.com/info/oneview](https://hpe.com/info/oneview)
+
+# License
+This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICENSE) for more info.
