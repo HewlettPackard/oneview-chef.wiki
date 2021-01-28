@@ -1,36 +1,17 @@
-Welcome to the oneview-chef wiki!
+# Welcome to the HPE OneView SDK for Chef wiki!
 
-# HPE OneView SDK for Chef
-
-## Build Status 
-
-OV Version | 5.60 | 5.50 | 5.40 | 5.30 |
-| ------------- |:-------------:| -------------:| -------------:| -------------:|
-SDK Version/Tag | [Master](https://github.com/HewlettPackard/oneview-chef/tree/master) | [v3.7.0](https://github.com/HewlettPackard/oneview-chef/releases/tag/v3.7.0) | [v3.6.0](https://github.com/HewlettPackard/oneview-chef/releases/tag/v3.6.0) | [v3.5.0](https://github.com/HewlettPackard/oneview-chef/releases/tag/v3.5.0) |
-Build Status | ![Build status](https://ci.appveyor.com/api/projects/status/u84505l6syp70013?svg=true)| ![Build status](https://ci.appveyor.com/api/projects/status/u84505l6syp70013?svg=true)| ![Build status](https://ci.appveyor.com/api/projects/status/u84505l6syp70013?svg=true)| ![Build status](https://ci.appveyor.com/api/projects/status/u84505l6syp70013?svg=true)|
-
-## Introduction
+# Introduction
 
 HPE OneView makes it simple to deploy and manage today’s complex hybrid cloud infrastructure. HPE OneView can help you transform your data center to software-defined, and it supports HPE’s broad portfolio of servers, storage, and networking solutions, ensuring the simple and automated management of your hybrid infrastructure. Software-defined intelligence enables a template-driven approach for deploying, provisioning, updating, and integrating compute, storage, and networking infrastructure.
 
 The HPE OneView Chef SDK enables developers to easily build integrations and scalable solutions with HPE OneView and HPE Image Streamer. You can find the latest supported HPE OneView Chef SDK [here](https://github.com/HewlettPackard/oneview-chef/releases/latest)
 
-## What's New
-
-HPE OneView Chef library extends support of the SDK to OneView REST API version 2200 (OneView v5.50)
-
-Please refer to [notes](https://github.com/HewlettPackard/oneview-chef/blob/master/CHANGELOG.md) for more information on the changes , features supported and issues fixed in this version
-
-## Getting Started 
+# Installation
+HPE OneView SDK for Chef can be installed from Source and Docker container installation methods. You can either use a docker container which will have the HPE OneView SDK for Chef installed or perform local installation manually.
 
 ## Requirements
  - Ruby >= 2.4.1 (We recommend using Ruby >= 2.4.1)
  - Chef >= 12.0  (We recommend using Chef >= 13.12 if possible)
-
-## Installation and Configuration
-HPE OneView SDK for Chef can be installed from Source and Docker container installation methods. You can either use a docker container which will have the HPE OneView SDK for Chef installed or perform local installation manually.
-	
-## Installation
 
 ## Docker Setup for oneview-chef
 The light weight containerized version of the HPE OneView SDK for Chef is available in the [Docker Store](https://hub.docker.com/r/hewlettpackardenterprise/hpe-oneview-sdk-for-chef). The Docker Store image tag consist of two sections: <sdk_version-OV_version>
@@ -74,6 +55,9 @@ The cookbook 'metadata' is not intended to include any recipes instead specifies
 # my_cookbook/metadata.rb
 depends 'oneview', '~> 3.7.0'
 ```
+***
+
+# Configuration
 
 ## Credentials
 In order to manage HPE OneView and HPE Synergy Image Streamer resources, you will need to provide authentication credentials. There are 2 ways to do this:
@@ -155,16 +139,18 @@ You can find the resource examples [here](https://github.com/HewlettPackard/onev
  - attributes: client, data, scopes, etc.
  - methods: :create, :delete, :delete_bulk
 
-## Getting Help 
+***
 
-Are you running into a road block? Have an issue with unexpected bahriov? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-chef/issues)
+# Getting Help - How can I get help & support
+
+Are you running into a road block? Have an issue with unexpected bahavior? Feel free to open a new issue on the [issue tracker](https://github.com/HewlettPackard/oneview-chef/issues)
 
 For more information on how to open a new issue refer to [How can I get help & support](https://github.com/HewlettPackard/oneview-chef/wiki#getting-help---how-can-i-get-help—support)
 
-## License
+# License
 This project is licensed under the Apache 2.0 license. Please see [LICENSE](LICENSE) for more info.
 
-## Contributing and feature requests
+# Contributing and feature requests
 **Contributing:** You know the drill. Fork it, branch it, change it, commit it, and pull-request it.
 We are passionate about improving this project, and glad to accept help to make it better. However, keep the following in mind:
 
@@ -174,7 +160,7 @@ We are passionate about improving this project, and glad to accept help to make 
 **Feature Requests:** If you have a need that is not met by the current implementation, please let us know (via a new issue).
 This feedback is crucial for us to deliver a useful product. Do not assume we have already thought of everything, because we assure you that is not the case.
 
-## Testing
+# Testing
  - Style (Rubocop & Foodcritic): `$ rake style`
  - Unit: `$ rake unit`
  - Run all tests: `$ rake test`
@@ -182,33 +168,35 @@ This feedback is crucial for us to deliver a useful product. Do not assume we ha
 
  For more information please refer to the [Testing guidelines](TESTING.md).
 
-## Contributors
+# Contributors
 
 You can find the list of contributors [here](https://github.com/HewlettPackard/oneview-chef/graphs/contributors)
 
-## Additional Resources 
+# Additional Resources 
 
-**HPE OneView Documentation**
+### SDKs for HPE OneView 
 
-[HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+* [HPE OneView PowerShell Library](https://github.com/HewlettPackard/POSH-HPEOneView)
+* [HPE OneView Chef Library](https://github.com/HewlettPackard/oneview-chef)
+* [HPE OneView PythonLibrary](https://github.com/HewlettPackard/oneview-python)
+* [HPE OneView Ruby Library](https://github.com/HewlettPackard/oneview-sdk-ruby)
+* [HPE OneView Go Language Library](https://github.com/HewlettPackard/oneview-golang)
+* [HPE OneView Terraform Library](https://github.com/HewlettPackard/terraform-provider-oneview)
 
-[HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+### HPE OneView Documentation on the HPE Enterprise Information Library
 
-[HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
-
-[HPE OneView User Guide](http://hpe.com/info/OneView/docs)
-
-[HPE OneView Online Help](http://hpe.com/info/OneView/docs)
-
-[HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
-
-[HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
-
-[HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
+* [HPE OneView Release Notes](http://hpe.com/info/OneView/docs)
+* [HPE OneView Support Matrix](http://hpe.com/info/OneView/docs)
+* [HPE OneView Installation Guide](http://hpe.com/info/OneView/docs)
+* [HPE OneView User Guide](http://hpe.com/info/OneView/docs)
+* [HPE OneView Online Help](http://hpe.com/info/OneView/docs)
+* [HPE OneView REST API Reference](http://hpe.com/info/OneView/docs)
+* [HPE OneView Firmware Management White Paper](http://hpe.com/info/OneView/docs)
+* [HPE OneView Deployment and Management White Paper](http://hpe.com/info/OneView/docs)
 
 
-**HPE OneView Community**
+### HPE OneView Community
 
-[HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
+* [HPE OneView Community Forums](http://hpe.com/info/oneviewcommunity)
 
 Learn more about HPE OneView at [hpe.com/info/oneview](https://hpe.com/info/oneview)
